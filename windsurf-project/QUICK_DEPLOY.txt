@@ -1,0 +1,22 @@
+🚀 COMPLETE SETUP - READY TO DEPLOY 🚀
+
+FILES NEEDED FOR REPLIT:
+✅ telegram_report_bot.py - Main bot with image support
+✅ requirements.txt - All dependencies
+✅ photo_2025-11-01_11-31-43.jpg - Welcome image
+✅ .replit - Replit configuration
+✅ keep_alive.py - 24/7 keep alive script
+
+STEP 1: Go to https://replit.com
+STEP 2: Create account/login
+STEP 3: Create Python Repl named "telegram-report-bot"
+STEP 4: Upload all 5 files above
+STEP 5: Run in shell: pip install -r requirements.txt
+STEP 6: Run: python telegram_report_bot.py
+STEP 7: Enable "Always On" in Autosave settings
+
+BOT CREDENTIALS:
+🔑 Token: 8428149686:AAHVlQPvh4Op0wyAmDcVbuHTg2iA4JYPxvc
+👤 Admin ID: 5573464477
+
+✅ RESULT: Bot runs 24/7 without laptop!

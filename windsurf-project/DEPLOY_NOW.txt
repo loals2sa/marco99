@@ -1,0 +1,17 @@
+🎯 **DOWNLOAD READY - DEPLOY IN 2 MINUTES!**
+
+📁 **File to Download:** telegram_bot_complete.zip
+
+🚀 **Steps:**
+1. Download: telegram_bot_complete.zip
+2. Go to: https://replit.com
+3. Create Python Repl: "telegram-bot"
+4. Upload ALL files from zip
+5. Run: pip install -r requirements.txt
+6. Run: python telegram_report_bot.py
+7. Enable "Always On"
+
+✅ **Bot Live 24/7!**
+
+🔑 Token: 8428149686:AAHVlQPvh4Op0wyAmDcVbuHTg2iA4JYPxvc
+👤 Admin: 5573464477
